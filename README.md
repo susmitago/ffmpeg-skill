@@ -900,6 +900,8 @@ npx ffmpeg-skill doctor --json              # checks the invoked npm package, no
 
 ## Development
 
+The [contract suite](tests/test_contract.py) checks the tool interface. The [parallel runner](tests/run_parallel.py) distributes end-to-end tests, while the [picture suite](tests/test_picture.py) isolates one tool group.
+
 ```bash
 npm test                      # tests/run_parallel.py (test_all.py's end-to-end modules, sharded across the cores) + tests/test_contract.py
 python3 tests/test_picture.py # one tool group on its own (analysis, editing, cut_copy, audio, picture, delivery, orchestration, accel, asr)
